@@ -1,0 +1,6 @@
+{
+  "name": "Syntex.io",
+  "description": "Next-Gen Digital Infrastructure and SaaS Architecting Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
